@@ -1,4 +1,4 @@
-# SystemVerilog Practice :tropical-fish:
+# SystemVerilog Practice :tropical_fish:
 
 Six problems, each with an template to fill in, a self-checking testbench, and a
 reference solution. They climb from a warm-up FIFO to a trading state machine 
